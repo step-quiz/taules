@@ -1,0 +1,156 @@
+/*
+============================================================================
+PROJECTE: taules (Step Quiz, vanilla JS)
+FITXER: css/web.css
+ROL: El que és només de Taules: l'operació en gran, el teclat de xifres, la
+     taula que es va omplint, els punts de les pistes i el codi.
+DEPENDÈNCIES: css/tokens.css i css/base.css (es carreguen abans).
+============================================================================
+*/
+.anterior {
+    min-height: 1.45em;
+    margin: 0 0 6px;
+    text-align: center;
+    color: var(--be);
+    font-weight: 600;
+}
+h1.petit {
+    text-align: center;
+    font-size: 1em;
+    font-weight: 600;
+    color: var(--text-suau);
+}
+.operacio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    margin: 6px 0 16px;
+    font-size: 2.3em;
+    font-weight: 600;
+}
+.operacio .camp {
+    width: 2.1em;
+    min-height: 1.6em;
+    padding: 0;
+    font-size: 1em;
+}
+.tecles {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 330px;
+    margin: 0 auto 8px;
+    gap: 8px;
+}
+.tecles button {
+    min-height: 54px;
+    font-size: 1.35em;
+}
+.tecles button:last-child {
+    background: var(--primari);
+    border-color: var(--primari);
+    color: var(--sobre-primari);
+}
+.punts {
+    max-width: 100%;
+    max-height: 200px;
+}
+.taulell > svg.punts {
+    width: auto;
+}
+.punt.base {
+    fill: var(--gris);
+}
+.punt.nou {
+    fill: var(--taronja);
+}
+.punt.fora {
+    fill: none;
+    stroke: var(--taronja);
+    stroke-width: 0.08;
+    stroke-dasharray: 0.18 0.14;
+}
+.graella {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 8px;
+    border-collapse: separate;
+    border-spacing: 3px;
+    table-layout: fixed;
+}
+.graella th,
+.graella td {
+    height: 34px;
+    padding: 0;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 0.94em;
+}
+.graella th {
+    color: var(--text-suau);
+}
+.graella td {
+    background: var(--panell);
+    border: 1px solid var(--vora-panell);
+}
+.graella td:first-child {
+    background: none;
+    border: 0;
+}
+.graella td.sap {
+    background: var(--primari-clar);
+    border-color: var(--primari-clar);
+    color: var(--primari-fosc);
+    font-weight: 700;
+}
+.graella td.mig {
+    background: linear-gradient(135deg, var(--primari-clar) 50%, var(--panell) 50%);
+}
+.graella td.costa {
+    border: 2px dashed var(--taronja);
+}
+.peu-figura {
+    text-align: center;
+    font-size: 0.86em;
+    color: var(--text-suau);
+}
+.codi {
+    margin-top: 18px;
+}
+.codi p {
+    margin: 2px 0 8px;
+    font-size: 0.9em;
+    color: var(--text-suau);
+}
+.lletres {
+    display: block;
+    font-family: ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace;
+    font-size: 1.02em;
+    letter-spacing: 0.04em;
+    overflow-wrap: anywhere;
+    user-select: all;
+}
+.camp.llarg {
+    width: 100%;
+    margin-bottom: 8px;
+    font-family: ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace;
+    font-size: 1em;
+    font-weight: 400;
+    text-align: left;
+    resize: vertical;
+}
+.costen {
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.costen li {
+    padding: 10px 14px;
+    border: 1px solid var(--vora);
+    border-radius: var(--radi);
+    background: var(--panell);
+    font-size: 1.15em;
+    font-weight: 600;
+}
